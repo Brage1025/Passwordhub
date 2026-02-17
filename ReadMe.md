@@ -24,3 +24,13 @@ This project dosn't save any passwords or other details.
 ## License
 
 This project is open source and available for educational purposes.
+
+---
+
+<div align="center">
+
+Created by Brage1025
+
+_"To &lt;div&gt; or not to &lt;div&gt;, that is the question."_
+
+</div>
